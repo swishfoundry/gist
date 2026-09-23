@@ -14,13 +14,14 @@
       "icon": "✦",
       "access": "public",
       "models": [
-        { "id": "claude-opus-5", "name": "Opus 5", "description": "Most capable model", "isDefault": true },
+        { "id": "claude-opus-5-5", "name": "Opus 5.5", "description": "Most capable model", "isDefault": true },
+        { "id": "claude-opus-5", "name": "Opus 5", "description": "Previous generation Opus" },
         { "id": "claude-opus-5[1m]", "name": "Opus 5 (1M)", "description": "1M context window" },
         { "id": "claude-fable-5-1", "name": "Fable 5.1", "description": "Deepest reasoning, premium pricing" },
         { "id": "claude-sonnet-5", "name": "Sonnet 5", "description": "Balanced performance" },
         { "id": "claude-haiku-4-5", "name": "Haiku 4.5", "description": "Fast and efficient" },
         { "id": "claude-fable-5", "name": "Fable 5", "description": "Previous generation Fable" },
-        { "id": "claude-opus-4-8", "name": "Opus 4.8", "description": "Previous generation Opus" },
+        { "id": "claude-opus-4-8", "name": "Opus 4.8", "description": "Legacy Opus" },
         { "id": "claude-opus-4-8[1m]", "name": "Opus 4.8 (1M)", "description": "1M context window" },
         { "id": "claude-opus-4-7", "name": "Opus 4.7", "description": "Legacy Opus" },
         { "id": "claude-opus-4-7[1m]", "name": "Opus 4.7 (1M)", "description": "1M context window" },
@@ -36,7 +37,7 @@
     "codex": {
       "name": "Codex",
       "icon": "◈",
-      "access": "public",
+      "access": "private",
       "models": [
         { "id": "gpt-6-astra", "name": "GPT-6 Astra", "description": "Frontier computer use and software engineering", "isDefault": true },
         { "id": "gpt-5.6-sol", "name": "GPT-5.6 Sol", "description": "High capability" },
@@ -48,6 +49,18 @@
         { "id": "gpt-5.1-codex", "name": "GPT-5.1 Codex", "description": "Previous agentic coding model" },
         { "id": "gpt-5.1-codex-mini", "name": "GPT-5.1 Codex Mini", "description": "Fast and efficient" },
         { "id": "gpt-5.1", "name": "GPT-5.1", "description": "General purpose" }
+      ]
+    },
+    "opencode": {
+      "name": "opencode",
+      "icon": "◎",
+      "access": "public",
+      "models": [
+        { "id": "opencode/big-pickle", "name": "Big Pickle", "description": "Free, 200k context", "isDefault": true },
+        { "id": "opencode/nemotron-3-ultra-free", "name": "Nemotron 3 Ultra", "description": "Free, 1M context" },
+        { "id": "opencode/nemotron-3.5-lightning-free", "name": "Nemotron 3.5 Lightning", "description": "Free, fast" },
+        { "id": "opencode/mimo-v2.5-free", "name": "MiMo V2.5", "description": "Free, 200k context" },
+        { "id": "opencode/muse-spark-1.3-contributor-free", "name": "Muse Spark 1.3", "description": "Free, 1M context" }
       ]
     },
     "gemini": {
